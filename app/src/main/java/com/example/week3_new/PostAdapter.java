@@ -11,6 +11,7 @@ import android.widget.TextView;
 
 import java.util.List;
 
+
 public class PostAdapter extends BaseAdapter {
     List<Post> postList;
     LayoutInflater inflater;
